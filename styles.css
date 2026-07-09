@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 1440px;
+    min-height: 100vh;
+    background-color: hsl(212, 45%, 89%);
+}
+
+.innerContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    max-width: 320px;
+    padding: 0.7rem;
+    background-color: #fff;
+    border-radius: 15px;
+}
+
+.textContainer {
+    padding: 0 20px;
+}
+
+.qrCode {
+    max-width: 100%;
+    border-radius: 15px;
+}
+
+h2 {
+    margin: 15px 0;
+    font-size: 22px;
+    font-weight: 700;
+    text-align: center;
+    color: hsl(218, 44%, 22%);
+}
+
+p {
+    margin-bottom: 25px;
+    font-size: 15px;
+    font-weight: 400;
+    text-align: center;
+    color: hsl(216, 15%, 48%);
+}
